@@ -7,8 +7,9 @@ Common and understandable terminology is essential for sharing data and informat
 We thank all those who have contributed to the development of this tool and the terms within it.
 
 This tool is licensed according to CCBy 4.0 and that being so, we ask that you acknowledge its use by citing (until an updated paper is available):
+
 Laporte M-A., Mougenot I., Garnier E. (2012) ThesauForm-traits: a web-based collaborative tool to develop a thesaurus for plant functional diversity research. _Ecological Informatics_ 11: 34-44. 
 
-**Organisations**: The Foundation for the Research on Biodiversity via its synthesis centre, CESAB, the Région Provence-Alpes- Côte d'Azur.
+**Organisations**: The Foundation for the Research on Biodiversity via its synthesis centre, CESAB, the Région Provence-Alpes-Côte d'Azur.
 
 **Special thanks are due to**: Orlane Anneville (INRA, France), Pier-Luigi Buttigieg (Alfred-Wegener-Institut, Germany), Aurelie Delavaud (FRB, France), Bruno Fady (INRA, France), Eric Garnier (CESAB, CNRS, France), Mickaël Hedde (INRA, France), Michel Kublicki (IRD, France), Baptiste Laporte (CESAB, France), Marie-Angelique Laporte (Biodiversity International, Switzerland), Catherine Leigh (INRA, Griffith Univ, Australia), Benjamin Pey (University of Toulouse, France), Mark Schildhauer (NCEAS, U.S.A.), Jules Segrestin (CNRS, France), Alison Specht (CESAB, France), Cyrille Violle (CNRS, France), Ramona Walls (University of Arizona, U.S.A.).
