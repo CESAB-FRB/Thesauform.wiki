@@ -1,4 +1,4 @@
-[[images/CESAB_FRB_logos_rvb_sm.jpg]]
+[[images/CESAB_FRB_logos_rvb_sm.jpg|width="48"]]
 <img src="/images/CESAB_FRB_logos_rvb_sm.jpg" width="48">
 This is a site for you to download a tool we have created to assist you create a standardised and communicable thesaurus for the terms ecologists and biologists use: the CESAB Thesauform.
 
