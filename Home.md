@@ -1,5 +1,5 @@
 [[images/CESAB_FRB_logos_rvb_sm.jpg]]
-<img src="images/CESAB_FRB_logos_rvb_sm.jpg" width="48">
+<img src="/images/CESAB_FRB_logos_rvb_sm.jpg" width="48">
 This is a site for you to download a tool we have created to assist you create a standardised and communicable thesaurus for the terms ecologists and biologists use: the CESAB Thesauform.
 
 Common and understandable terminology is essential for sharing data and information. The lack of clear terminology and definitions of those terms is very evident in a synthesis centre, where our business is to assist researchers to aggregate existing data. In some fields, such as in the identification and definition of plant traits, we are well progressed, but in others much less so.
