@@ -14,4 +14,4 @@ Laporte M-A., Mougenot I., Garnier E. (2012) ThesauForm-traits: a web-based coll
 
 **Special thanks are due to**: Orlane Anneville (INRA, France), Pier-Luigi Buttigieg (Alfred-Wegener-Institut, Germany), Aurelie Delavaud (FRB, France), Bruno Fady (INRA, France), Eric Garnier (CESAB, CNRS, France), Mickaël Hedde (INRA, France), Michel Kublicki (IRD, France), Baptiste Laporte (CESAB, France), Marie-Angelique Laporte (Biodiversity International, Switzerland), Catherine Leigh (INRA, Griffith Univ, Australia), Benjamin Pey (University of Toulouse, France), Marie-Claude Quidoz (CNRS, France), Mark Schildhauer (NCEAS, U.S.A.), Jules Segrestin (CNRS, France), Alison Specht (CESAB, France), Cyrille Violle (CNRS, France), Ramona Walls (University of Arizona, U.S.A.).
 
-Any comments on this code please contact baptiste.laporte@fondationbiodiversite.fr
+Any comments on this code please contact cesab@fondationbiodiversite.fr
