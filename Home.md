@@ -1,4 +1,4 @@
-<img src="https://github.com/CESAB-FRB/Thesauform/wiki/images/CESAB_FRB_logos_rvb_sm.jpg" width="100"> <img src="https://github.com/CESAB-FRB/Thesauform/wiki/images/region-paca2_web.jpg" width="120">
+<img src="https://raw.githubusercontent.com/CESAB-FRB/Thesauform/master/IMG/logo%20FRB%20%2B%20Cesab%20francais_vsm.jpg" width="100"> <img src="https://github.com/CESAB-FRB/Thesauform/wiki/images/region-paca2_web.jpg" width="120">
 
 This is a site for you to access a tool we have created to assist you create a standardised and communicable thesaurus for the terms ecologists and biologists use: **the CESAB Thesauform**.
 
